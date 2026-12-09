@@ -4,6 +4,9 @@ import PostDetail from '@/views/PostDetail.vue'
 import About from '@/views/About.vue'
 import Chat from '@/views/Chat.vue'
 
+// 实验室按需加载，把题库和游戏代码从首屏 chunk 里分出去
+const Lab = () => import('@/views/Lab.vue')
+
 const routes = [
   {
     path: '/',
@@ -24,6 +27,11 @@ const routes = [
     path: '/chat',
     name: 'Chat',
     component: Chat
+  },
+  {
+    path: '/lab',
+    name: 'Lab',
+    component: Lab
   }
 ]
 

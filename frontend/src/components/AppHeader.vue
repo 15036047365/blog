@@ -9,6 +9,7 @@
         <router-link to="/" class="nav-link">首页</router-link>
         <router-link to="/about" class="nav-link">关于</router-link>
         <router-link to="/chat" class="nav-link">AI 助手</router-link>
+        <router-link to="/lab" class="nav-link">实验室</router-link>
       </nav>
     </div>
   </header>
